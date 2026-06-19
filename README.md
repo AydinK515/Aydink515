@@ -4,9 +4,9 @@ Incoming Computer Science student at the University of Notre Dame. I build full-
 
 ## What I'm working on
 
-I'm always working on a few projects, but my main focus right now is **Chat Rewards**.
+I'm always working on a few projects, but my main focus right now is Chat Rewards.
 
-Chat Rewards is a Discord application that helps community owners improve member retention and engagement by rewarding member participation. It gives users credits for chatting, completing quests, voting, playing games, and staying active, which they can spend on perks inside their communities.
+Chat Rewards is a Discord application that helps community owners improve member retention and engagement by rewarding member participation. It gives users credits for chatting, completing quests, playing games, and staying active, which they can spend on perks inside their communities.
 
 So far, Chat Rewards has reached:
 
@@ -29,3 +29,6 @@ Links:
 **Data:** SQLite, SQLAlchemy, Google Sheets API, PostHog  
 **Infrastructure:** Linux VPS, Nginx, Cloudflare, GitHub  
 **AI:** OpenAI API, OCR tooling, local context search
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/aydin-kurama-24aa1b336/)
