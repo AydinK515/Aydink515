@@ -10,8 +10,8 @@ Chat Rewards is a Discord application that helps community owners improve member
 
 So far, Chat Rewards has reached:
 
-- **1.4M+ users**
-- **6,200+ Discord servers**
+- **1.6M+ users**
+- **7,300+ Discord servers**
 - Ranked in the **top 1% of 50K Discord apps globally**
 - Monetized through premium subscriptions
 - Supported by a small team of trained support staff
