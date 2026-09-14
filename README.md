@@ -1,6 +1,6 @@
 # Aydin Kurama
 
-Incoming Computer Science student at the University of Notre Dame. I build full-stack software products, mostly around communities, education, automation, and AI.
+Computer Science student at the University of Notre Dame. I build full-stack software products, mostly around communities, education, automation, and AI.
 
 ## What I'm working on
 
